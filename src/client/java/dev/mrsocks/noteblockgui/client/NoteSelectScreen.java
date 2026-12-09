@@ -124,7 +124,7 @@ public class NoteSelectScreen extends Screen {
 
 	private void preview() {
 		float pitch = selectedInstrument.isTunable() ? (float) Math.pow(2.0, (selectedNote - 12) / 12.0) : 1.0f;
-		this.minecraft.getSoundManager().play(SimpleSoundInstance.forUI(selectedInstrument.getSoundEvent().value(), pitch));
+		this.minecraft.getSoundManager().play(SimpleSoundInstance.forUI(selectedInstrument.getSoundEvent(), pitch, 0.25f));
 	}
 
 	private void apply() {
